@@ -23,7 +23,7 @@ export function FloatingWhatsApp() {
       rel="noopener noreferrer"
       aria-label={`Chat on WhatsApp, ${contact.phoneDisplay}`}
       className={cn(
-        "group fixed right-4 bottom-4 z-30 flex h-14 items-center rounded-2xl bg-emerald px-3.5 text-ink shadow-[0_10px_40px_-10px_rgb(0_212_119/0.7)] transition-[opacity,translate,visibility] duration-300 sm:right-6 sm:bottom-6",
+        "group fixed right-4 bottom-20 z-30 flex h-14 items-center rounded-2xl bg-emerald px-3.5 text-ink shadow-[0_10px_40px_-10px_rgb(0_212_119/0.7)] transition-[opacity,translate,visibility] duration-300 sm:right-6 sm:bottom-20",
         atContact && "invisible translate-y-4 opacity-0",
       )}
     >
